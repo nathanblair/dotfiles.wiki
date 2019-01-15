@@ -1,3 +1,6 @@
+## Wiki
+- [ ] Expand on dotfile configurations for other applications in their wikis
+
 ## VIM
 - [ ] Figure out how coc works with vim quickfix
 
