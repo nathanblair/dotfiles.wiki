@@ -1,15 +1,10 @@
-cmake
+acpi
 code
 htop
-i3blocks
 intel-ucode
-make
-meson
 neofetch
 neovim
-netctl
-ntfs-3g
-openssh
+neovim-python
 otf-font-awesome
 powertop
 qtcreator
@@ -17,6 +12,7 @@ qutebrowser
 ranger
 rofi
 sway
+swaybar
 terminus-font
 termite
 tree
@@ -26,9 +22,6 @@ ttf-fira-sans
 ttf-hack
 ttf-inconsolata
 ttf-ubuntu-font-family
-virtualbox
-which
-wlroots
 yarn
 zsh
 
